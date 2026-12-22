@@ -10,7 +10,7 @@
   "license": "ISC",
   "dependencies": {
     "express": "^5.2.1",
-    "express-fileupload": "^1.1.10",
+    "express-fileupload": "^1.4.0",
     "ffi-napi": "^2.4.5",
     "http": "0.0.0",
     "javascript-obfuscator": "^4.2.2",
